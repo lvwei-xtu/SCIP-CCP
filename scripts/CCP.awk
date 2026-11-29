@@ -1744,7 +1744,7 @@ function fmt_f_key(key) {
       return "--"
    if (!(key in probfile) || nodes[key] <= 0)
       return "0"
-   return sprintf("%d", round(detaildomreds[key] / nodes[key]))
+   return sprintf("%d", round(domreds[key] / nodes[key]))
 }
 
 function fmt_pn_key(key) {
